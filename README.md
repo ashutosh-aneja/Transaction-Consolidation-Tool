@@ -4,6 +4,7 @@ create new database with name TransactionConsolidationDb in sql server locally, 
 Run the application
 
 Samples CSV Reports:
+
 [stripe-1797708733260.csv](https://github.com/user-attachments/files/36616493/stripe-1797708733260.csv)
 
 [razorpay-1797708778799.csv](https://github.com/user-attachments/files/36616489/razorpay-1797708778799.csv)
