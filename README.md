@@ -1,18 +1,12 @@
-[stripe-1797708733260.csv](https://github.com/user-attachments/files/36616493/stripe-1797708733260.csv)[razorpay-1797708778799.csv](https://github.com/user-attachments/files/36616489/razorpay-1797708778799.csv)Set DB Connection String, and create new database with name TransactionConsolidationDb then execute the sql scripts present in Database folder.
+Steps to run the application
+create new database with name TransactionConsolidationDb in sql server locally, Set DB Connection String in appsettings,  then execute the sql scripts present in Database folder on TransactionConsolidationDb db.
+
 Run the application
 
 Samples CSV Reports:
-[UploadinPayment ID,Created At,Amount,Currency,Notes
-pay_2001,12/03/2026,320.00,USD,Annual license renewal
-pay_2002,12/15/2026,125.75,EUR,Consulting retainer
-pay_2003,12/19/2026,75.00,US Dollar,Workshop ticket
-pay_2004,12/28/2026,60.00,Euro,Support add-ong razorpay-1797708778799.csv…]()
+[stripe-1797708733260.csv](https://github.com/user-attachments/files/36616493/stripe-1797708733260.csv)
 
-[Uploadiid,created,amount,currency,description
-ch_1001,2026-12-05T10:15:00Z,150.00,USD,Pro plan subscription
-ch_1002,2026-12-12T14:30:00Z,89.50,Euro,API overage charge
-ch_1003,2026-12-19T18:45:00Z,210.00,USD,Enterprise seat add-on
-ch_1004,2026-12-22T08:00:00Z,45.25,€,Starter packng stripe-1797708733260.csv…]()
+[razorpay-1797708778799.csv](https://github.com/user-attachments/files/36616489/razorpay-1797708778799.csv)
 
 
 Use Swagger or postman
